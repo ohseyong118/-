@@ -850,6 +850,18 @@
       "images": [
         "/uploads/programs/2026-10-03-1790995690300-1.jpg"
       ]
+    },
+    {
+      "published": true,
+      "date": "2026-12-05",
+      "category": "주간 식단표",
+      "title": "2026년 12월 둘째주 식단표",
+      "summary": "센터에서 직접 준비하는 이번 주 식단 안내입니다.",
+      "content": "",
+      "cover": "/uploads/programs/2026-12-05-1796435620050-1.jpg",
+      "images": [
+        "/uploads/programs/2026-12-05-1796435620050-1.jpg"
+      ]
     }
   ]
 }
