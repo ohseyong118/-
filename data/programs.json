@@ -862,6 +862,18 @@
       "images": [
         "/uploads/programs/2026-12-05-1796435620050-1.jpg"
       ]
+    },
+    {
+      "published": true,
+      "date": "2026-12-23",
+      "category": "오늘의 점심",
+      "title": "2026-12-23 오늘의 점심",
+      "summary": "꼬막비빔밥, 계란국, 조미김, 무생채, 배추김치",
+      "content": "꼬막비빔밥, 계란국, 조미김, 무생채, 배추김치",
+      "cover": "/uploads/programs/2026-12-23-1797998040104-1.jpg",
+      "images": [
+        "/uploads/programs/2026-12-23-1797998040104-1.jpg"
+      ]
     }
   ]
 }
